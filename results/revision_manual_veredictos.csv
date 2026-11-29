@@ -1,0 +1,81 @@
+caso,row_id,correcto,nota
+a) no_volvera en 1 estrella,219435,1,never again tras mala experiencia
+a) no_volvera en 1 estrella,299472,1,
+a) no_volvera en 1 estrella,318248,1,
+a) no_volvera en 1 estrella,397758,1,
+a) no_volvera en 1 estrella,472605,1,
+a) no_volvera en 1 estrella,475428,1,
+a) no_volvera en 1 estrella,509633,1,
+a) no_volvera en 1 estrella,594270,1,
+a) no_volvera en 1 estrella,627220,1,
+a) no_volvera en 1 estrella,674296,1,
+b) no_volvera en 4-5 estrellas,154249,0,hipotético (would never come back si no fuera por...)
+b) no_volvera en 4-5 estrellas,166077,0,frase general sobre otros clientes
+b) no_volvera en 4-5 estrellas,195788,0,se refiere a un plato (ribs) no al local
+b) no_volvera en 4-5 estrellas,210543,0,doble negación: no way i'm not coming back
+b) no_volvera en 4-5 estrellas,271090,0,positivo: can never go back to regular bowling
+b) no_volvera en 4-5 estrellas,272542,0,se refiere a otro local
+b) no_volvera en 4-5 estrellas,324510,0,intención pasada que no cumplió
+b) no_volvera en 4-5 estrellas,604444,1,correcto; reseña negativa con 5 estrellas (posible etiqueta errónea)
+b) no_volvera en 4-5 estrellas,616824,0,intención pasada que no cumplió
+b) no_volvera en 4-5 estrellas,632255,0,positivo: never again return to vegas without stopping here
+c) volvera en 5 estrellas,137850,1,
+c) volvera en 5 estrellas,318447,1,
+c) volvera en 5 estrellas,386684,1,
+c) volvera en 5 estrellas,450292,1,
+c) volvera en 5 estrellas,474602,1,
+c) volvera en 5 estrellas,485118,1,
+c) volvera en 5 estrellas,613000,1,
+c) volvera en 5 estrellas,614684,1,
+c) volvera en 5 estrellas,623351,1,
+c) volvera en 5 estrellas,640353,1,
+d) volvera en 1-2 estrellas,107874,1,
+d) volvera en 1-2 estrellas,125392,1,
+d) volvera en 1-2 estrellas,195603,0,cita del lema del local; el autor dice i won't be back
+d) volvera en 1-2 estrellas,254249,0,lo dice el camarero (i will be back for your order)
+d) volvera en 1-2 estrellas,260064,0,habla de volver a otro hotel
+d) volvera en 1-2 estrellas,339553,1,
+d) volvera en 1-2 estrellas,421750,1,
+d) volvera en 1-2 estrellas,529207,1,
+d) volvera en 1-2 estrellas,591412,0,negación no cubierta: highly unlikely i will return
+d) volvera en 1-2 estrellas,634532,0,vuelve a la ciudad no al local
+e) tema_espera en 1 estrella,72343,1,
+e) tema_espera en 1 estrella,254249,1,
+e) tema_espera en 1 estrella,305414,1,
+e) tema_espera en 1 estrella,397758,0,negado: there was no wait
+e) tema_espera en 1 estrella,432897,1,
+e) tema_espera en 1 estrella,494530,0,duración no espera (2 minutes he spent)
+e) tema_espera en 1 estrella,534113,1,
+e) tema_espera en 1 estrella,564381,1,
+e) tema_espera en 1 estrella,576464,1,retraso en respuesta (48 hours)
+e) tema_espera en 1 estrella,615753,0,duración del servicio no espera
+f) tema_espera en 5 estrellas,158539,1,
+f) tema_espera en 5 estrellas,259107,0,distancia (five minutes on the southside)
+f) tema_espera en 5 estrellas,271081,0,horario (sporadic hours)
+f) tema_espera en 5 estrellas,306449,0,will have to wait until my next visit
+f) tema_espera en 5 estrellas,333788,1,
+f) tema_espera en 5 estrellas,410573,1,
+f) tema_espera en 5 estrellas,461538,0,duración (there for an hour)
+f) tema_espera en 5 estrellas,464784,1,
+f) tema_espera en 5 estrellas,543757,1,
+f) tema_espera en 5 estrellas,594603,0,duración del servicio (1 hour to put on)
+g) tema_personal en 1 estrella,36216,1,
+g) tema_personal en 1 estrella,56812,1,
+g) tema_personal en 1 estrella,96889,1,
+g) tema_personal en 1 estrella,207435,1,
+g) tema_personal en 1 estrella,254249,1,
+g) tema_personal en 1 estrella,269479,1,
+g) tema_personal en 1 estrella,432897,1,
+g) tema_personal en 1 estrella,494530,0,bottle service (producto no personal)
+g) tema_personal en 1 estrella,594270,1,
+g) tema_personal en 1 estrella,642911,1,
+h) tema_gerencia en 5 estrellas,17654,1,elogio a los dueños
+h) tema_gerencia en 5 estrellas,243629,1,elogio al gerente
+h) tema_gerencia en 5 estrellas,259107,1,elogio a la gerente
+h) tema_gerencia en 5 estrellas,271081,1,mención neutra/negativa a otros locales
+h) tema_gerencia en 5 estrellas,318447,1,mención neutra (quiénes son los dueños)
+h) tema_gerencia en 5 estrellas,410573,1,elogio (el gerente sacó una mesa)
+h) tema_gerencia en 5 estrellas,461905,1,elogio (el gerente se disculpó y lo resolvió)
+h) tema_gerencia en 5 estrellas,485118,1,elogio
+h) tema_gerencia en 5 estrellas,586491,1,elogio a la dueña
+h) tema_gerencia en 5 estrellas,614661,1,elogio al dueño

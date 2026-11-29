@@ -1,0 +1,21 @@
+# Entorno de Python creado por uv
+.venv/
+__pycache__/
+*.pyc
+
+# Datos: NO se suben, se descargan con scripts/download_data.py
+data/
+.cache/
+
+# Configuración MCP real (lleva la ruta de cada ordenador). Se sube .mcp.json.example
+.mcp.json
+
+# Ajustes personales de Claude Code
+.claude/settings.local.json
+
+# Material del profesor (no forma parte de la entrega)
+*.pdf
+
+# Ficheros del sistema
+.DS_Store
+Thumbs.db

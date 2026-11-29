@@ -1,0 +1,29 @@
+[project]
+name = "yelp-exigencia"
+version = "1.0.0"
+description = "Práctica Big Data con IA: qué rasgos del texto acompañan a las reseñas exigentes de Yelp."
+readme = "README.md"
+# Misma versión de Python para cualquiera que repita el análisis; uv la descarga si falta.
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    # Debe coincidir con la DuckDB de mcp-server-motherduck 1.1.0: una base escrita
+    # con una DuckDB más nueva no la puede abrir el servidor MCP.
+    "duckdb==1.5.6",
+    "pandas>=2.2",
+    "pyarrow>=18",
+    "huggingface-hub>=0.34",
+    "transformers>=4.46",
+    "torch>=2.5",
+]
+
+[tool.uv]
+package = false
+
+# PyTorch solo CPU en Windows y Linux (la versión GPU ocupa varios GB y no hace falta).
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", marker = "sys_platform != 'darwin'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true

@@ -1,0 +1,27 @@
+comprobacion,esperado,obtenido,cuadra
+filas en reviews = 700.000 (ficha del dataset),700000.0,700000.0,True
+00_perfil: TOTAL = suma de grupos,700000.0,700000.0,True
+02_longitud_por_estrellas: suma de n = total,700000.0,700000.0,True
+03_temas_por_estrellas: suma de n = total,700000.0,700000.0,True
+05_intensidad_por_estrellas: suma de n = total,700000.0,700000.0,True
+04_temas_controlando_longitud: suma de n = total,700000.0,700000.0,True
+1★ % personal (Python re),51.7,51.7,True
+1★ reseñas no_volvera (Python re),16469.0,16469.0,True
+1★ mediana de palabras (Python),109.0,109.0,True
+2★ % personal (Python re),53.1,53.1,True
+2★ reseñas no_volvera (Python re),9116.0,9116.0,True
+2★ mediana de palabras (Python),117.0,117.0,True
+3★ % personal (Python re),48.0,48.0,True
+3★ reseñas no_volvera (Python re),1465.0,1465.0,True
+3★ mediana de palabras (Python),108.0,108.0,True
+4★ % personal (Python re),46.0,46.0,True
+4★ reseñas no_volvera (Python re),163.0,163.0,True
+4★ mediana de palabras (Python),95.0,95.0,True
+5★ % personal (Python re),44.5,44.5,True
+5★ reseñas no_volvera (Python re),137.0,137.0,True
+5★ mediana de palabras (Python),75.0,75.0,True
+muestra del modelo: filas,2000.0,2000.0,True
+muestra del modelo: mínimo por estrella,400.0,400.0,True
+predicciones = muestra (mismos row_id),2000.0,2000.0,True
+aciertos exactos: diagonal de 08 = recuento en pandas,1209.0,1209.0,True
+"09 % exacto total = diagonal / 2000 (±0,05 por redondeo)",60.5,60.45,True

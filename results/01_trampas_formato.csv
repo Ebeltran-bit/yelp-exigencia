@@ -1,0 +1,14 @@
+comprobacion,n_resenas,n_total
+a) reseñas con \n literal (barra + n),350784,700000
+"b) reseñas con \"" (comilla escapada)",125990,700000
+c) reseñas con \uXXXX (acentos escapados),16473,700000
+d) reseñas con salto de línea real en text,0,700000
+e) reseñas con algún carácter no ASCII en text,0,700000
+f) reseñas con algún carácter no ASCII en text_clean,16473,700000
+g) \bservice\b sobre text (sin limpiar),199302,700000
+h) \bservice\b sobre text_clean,208335,700000
+i) \bcaf\b sobre text (café mal leído),1349,700000
+j) \bcaf\b sobre text_clean,1354,700000
+"k) wait/waited/waiting/minutes/hours, sin filtrar",178932,700000
+"l) reseñas con ""can't wait"" (positivo, se excluye de espera)",7910,700000
+m) reseñas de menos de 5 palabras,3136,700000

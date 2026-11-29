@@ -1,0 +1,9 @@
+caso,n_revisadas,n_correctas,pct_correctas,n_en_muestra_actual
+a) no_volvera en 1 estrella,10,10,100.0,10
+b) no_volvera en 4-5 estrellas,10,1,10.0,10
+c) volvera en 5 estrellas,10,10,100.0,10
+d) volvera en 1-2 estrellas,10,5,50.0,10
+e) tema_espera en 1 estrella,10,7,70.0,10
+f) tema_espera en 5 estrellas,10,5,50.0,10
+g) tema_personal en 1 estrella,10,9,90.0,10
+h) tema_gerencia en 5 estrellas,10,10,100.0,10
