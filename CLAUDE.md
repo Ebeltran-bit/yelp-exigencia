@@ -56,7 +56,7 @@
 
 12. **Ninguna cifra en `report.md` que no esté en `results/*.csv`; nunca copies cifras de la exploración.**
     Motivo: en este proyecto las medianas de longitud se copiaron de una prueba sobre `text` sin limpiar
-    (108/74) y las buenas eran 109/75. Cada consulta final va en
+    (108/74) y las buenas eran 109/75.
     Cada consulta final va en `queries/NN_nombre.sql` con `ORDER BY` completo y números redondeados en SQL. Al terminar:
     `uv run scripts/reproduce.py --check` (debe decir REPRODUCIBLE) y `uv run scripts/verify.py`.
 
